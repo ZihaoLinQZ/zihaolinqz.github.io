@@ -5,6 +5,27 @@
 #   lead        true if Zihao is (co-)first author;  corresponding: true if (co-)corresponding
 #   authors     "*" = equal contribution, "†" = corresponding author
 
+- abbr: VideoHarness-SRSI
+  title: "VideoHarness-SRSI: Structured Recursive Self-Improvement for Video Understanding Harness"
+  authors: "Zihao Lin, Haoyu Dong, Haobo Xu, Chi-Chih Chang, Xuying Ning, Yinglong Xia, Shuang Yang, Zhuokai Zhao, Xinying Song, Dongfang Liu, Lifu Huang, Yang Song, Qifan Wang"
+  venue: "ICLR 2027"
+  short_venue: "ICLR'27"
+  year: 2027
+  areas: [evolving, agents]
+  lead: true
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2610.19424" }
+
+- abbr: VideoGen-Agent
+  title: "VideoGen-Agent: Reinforcing Video Generation Agents"
+  authors: "Binxu Li, Haoyi Duan, Yuhui Zhang, Yaohui Zhang, Zihao Lin, Kaituo Feng, Suozhi Huang, Xiangyi Li, Yu Li, Chunyuan Li, Shilong Liu, Mengdi Wang"
+  venue: "ICLR 2027"
+  short_venue: "ICLR'27"
+  year: 2027
+  areas: [agents, rl]
+  links:
+    - { name: arXiv, url: "https://arxiv.org/abs/2609.24997" }
+
 - abbr: Confident First, Reflective Second
   title: "Confident First, Reflective Second: Reinforcement Learning of Confidence-Preserving Reflection for Video Understanding"
   authors: "Zihao Lin, Jingyuan Liu, Yucheng Zhang, Yuguang Yao, Lifu Huang"
@@ -15,17 +36,6 @@
   lead: true
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2610.36467" }
-
-- abbr: VideoHarness-SRSI
-  title: "VideoHarness-SRSI: Structured Recursive Self-Improvement for Video Understanding Harness"
-  authors: "Zihao Lin, Haoyu Dong, Haobo Xu, Chi-Chih Chang, Xuying Ning, Yinglong Xia, Shuang Yang, Zhuokai Zhao, Xinying Song, Dongfang Liu, Lifu Huang, Yang Song, Qifan Wang"
-  venue: "arXiv preprint, 2026"
-  short_venue: "Preprint"
-  year: 2026
-  areas: [evolving, agents]
-  lead: true
-  links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2610.19424" }
 
 - abbr: MMedAgent-Plus
   title: "MMedAgent-Plus: Scaling Multimodal Medical Agents across Modalities, Tasks and Workflows"
@@ -48,16 +58,6 @@
   areas: [evolving]
   links:
     - { name: arXiv, url: "https://arxiv.org/abs/2609.37834" }
-
-- abbr: VideoGen-Agent
-  title: "VideoGen-Agent: Reinforcing Video Generation Agents"
-  authors: "Binxu Li, Haoyi Duan, Yuhui Zhang, Yaohui Zhang, Zihao Lin, Kaituo Feng, Suozhi Huang, Xiangyi Li, Yu Li, Chunyuan Li, Shilong Liu, Mengdi Wang"
-  venue: "arXiv preprint, 2026"
-  short_venue: "Preprint"
-  year: 2026
-  areas: [agents, rl]
-  links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2609.24997" }
 
 - abbr: UniTemp
   title: "UniTemp: Unlocking Video Generation in Any Temporal Order via Bidirectional Distillation"

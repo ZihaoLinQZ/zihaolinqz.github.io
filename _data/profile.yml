@@ -2,10 +2,10 @@
 
 # Google Scholar statistics shown on the homepage. Update these by hand.
 citations:
-  total: "1k+"
-  first_corresponding: "400+"
-  h_index: 14
-  updated: "Oct 2026"
+  total: "1.1k+"
+  first_corresponding: "500+"
+  h_index: 20
+  updated: "Dec 2026"
 
 # Entries with `cv_only: true` appear on /cv/ but not on the homepage.
 experience:
